@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>maximus helmy — Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="navbar">
+      <a href="#hero" class="nav-logo">𓂀 <span>maximus</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Hire Me</a></li>
+      </ul>
+
+      <div class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#skills" onclick="closeMobile()">Skills</a>
+      <a href="#projects" onclick="closeMobile()">Projects</a>
+      <a href="#experience" onclick="closeMobile()">Experience</a>
+      <a href="#contact" onclick="closeMobile()">Hire Me</a>
+    </div>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-line-left"></div>
+      <div class="hero-line-right"></div>
+
+      <!-- Pyramid SVG Background -->
+      <svg
+        class="hero-pyramid"
+        viewBox="0 0 900 400"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <polygon
+          points="450,20 870,380 30,380"
+          fill="none"
+          stroke="#C9A84C"
+          stroke-width="1"
+        />
+        <polygon
+          points="450,100 790,380 110,380"
+          fill="none"
+          stroke="#C9A84C"
+          stroke-width="0.5"
+          opacity="0.5"
+        />
+        <polygon
+          points="450,180 710,380 190,380"
+          fill="none"
+          stroke="#C9A84C"
+          stroke-width="0.5"
+          opacity="0.3"
+        />
+        <line
+          x1="210"
+          y1="260"
+          x2="690"
+          y2="260"
+          stroke="#C9A84C"
+          stroke-width="0.4"
+          opacity="0.4"
+        />
+        <line
+          x1="300"
+          y1="320"
+          x2="600"
+          y2="320"
+          stroke="#C9A84C"
+          stroke-width="0.4"
+          opacity="0.4"
+        />
+      </svg>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          𓆣 &nbsp; FRONT-END (REACT) · Flutter · UI/UX &nbsp; 𓆣
+        </div>
+        <h1 class="hero-name">
+          maximus<br />
+          <span class="accent">helmy</span>
+        </h1>
+        <p class="hero-subtitle">
+          Building Digital Empires — One Line at a Time
+        </p>
+
+        <div class="hiero-divider"><span>𓇳</span></div>
+
+        <a href="#projects" class="btn-cartouche">View My Work</a>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="arrow"></div>
+      </div>
+    </section>
+
+    <div class="gold-bar"></div>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about">
+      <div class="about-grid">
+        <!-- Avatar side -->
+        <div class="about-image-wrap reveal">
+          <div class="about-avatar">
+            <img src="image/max.jpg" alt="My Photo" />
+            <div class="about-frame-tl"></div>
+            <div class="about-frame-br"></div>
+          </div>
+          <div class="about-badge">
+            <span class="num">2+</span>
+            <span class="lbl">Years</span>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text-block reveal reveal-delay-2">
+          <div class="section-label">𓃭 About Me</div>
+          <h2 class="section-title">
+            Crafting Experiences<br />Like <em>Ancient Temples</em>
+          </h2>
+
+          <p>
+            A front-end developer, Flutter developer, and UI/UX designer with
+            over two years of experience crafting seamless digital experiences.
+            Just as ancient architects built timeless monuments, I build
+            scalable and elegant systems that stand the test of time.
+          </p>
+          <p>
+            I specialise in end-to-end product development — from pixel-perfect
+            interfaces in Figma to robust front-end, and beautiful mobile apps
+            that feel like magic on any device.
+          </p>
+
+          <div class="about-social">
+            <a href="https://github.com/MAXIMOUSHELMY" target="_blank"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/maximus-helmy-664148335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/maximus.helmy.2025/"
+              target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="https://codeforces.com/profile/maximus1250" target="_blank"
+              ><i class="fab fa-codeforces"></i
+            ></a>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="num">5+</span>
+              <span class="lbl">Projects</span>
+            </div>
+            <!-- <div class="stat-item">
+              <span class="num">15+</span>
+              <span class="lbl">Clients</span>
+            </div> -->
+            <div class="stat-item">
+              <span class="num">∞</span>
+              <span class="lbl">Passion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-bar"></div>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills">
+      <div class="skills-inner">
+        <div class="reveal">
+          <div class="section-label">𓆑 Skills</div>
+          <h2 class="section-title">My Sacred<br /><em>Knowledge</em></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="shimmer"></div>
+            <span class="skill-icon">⚡</span>
+            <div class="skill-name">FRONT-END Web</div>
+            <p class="skill-desc">
+              React Express. Building robust end-to-end web solutions with
+              clean, scalable architecture.
+            </p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-2">
+            <div class="shimmer"></div>
+            <span class="skill-icon">📱</span>
+            <div class="skill-name">Flutter / Mobile</div>
+            <p class="skill-desc">
+              Cross-platform mobile apps for iOS & Android. Smooth animations,
+              native performance, pixel-perfect UI.
+            </p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-3">
+            <div class="shimmer"></div>
+            <span class="skill-icon">🎨</span>
+            <div class="skill-name">UI/UX Design</div>
+            <p class="skill-desc">
+              Figma, user research, design systems & prototyping. Crafting
+              experiences that feel intuitive and look stunning.
+            </p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="88"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="shimmer"></div>
+            <span class="skill-icon">🗄️</span>
+            <div class="skill-name">Databases</div>
+            <p class="skill-desc">
+              PostgreSQL — architecting data structures that scale elegantly
+              under pressure.
+            </p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-bar"></div>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects">
+      <div class="reveal">
+        <div class="section-label">𓇳 Projects</div>
+        <h2 class="section-title">Monuments<br />I've <em>Built</em></h2>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal reveal-delay-1">
+          <div
+            class="project-thumb"
+            style="background: linear-gradient(135deg, #1a3a5c, #2b6b8e)"
+          >
+            <span class="thumb-emoji">
+              <img src="/image/BAK BAK.jpeg" alt="BAK BAK E-Commerce" class="BAK-image" />
+            </span>
+            <div class="project-tag">FLUTTER </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">BAK BAK E-Commerce</h3>
+            <p class="project-desc">
+             A bakery app that interacts with customers, allows you to add products, and offers shipping, purchasing, and all necessary operations.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">FLUTTER</span>
+              <span class="tech-pill">firebase</span>
+              <span class="tech-pill">statemangment</span>
+            </div>
+            <div class="project-links">
+              <!-- <a href="#" class="project-link">Live Demo →</a> -->
+              <a href="https://github.com/MAXIMOUSHELMY/bakery_app" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div
+            class="project-thumb"
+            style="background: linear-gradient(135deg, #3d1a00, #7a3a0a)"
+          >
+            <span class="thumb-emoji">
+              <img src="/image/ballon.png" alt="ballon game" class="ballon-image" />
+            </span>
+            <div class="project-tag">JAVA</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">BALLON GAME</h3>
+            <p class="project-desc">
+              The idea of ​​the game is that you start with a balloon, and the balloon starts to rise upwards collecting coins. There are two types of coins (5 points and 1 & 1 points). As the balloon moves, birds appear whose goal is to make you lose your lives. You have 3 lives in each game before you lose.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Java OOP</span>
+              <span class="tech-pill">JFrame </span>
+              <span class="tech-pill">JPanel </span>
+              <span class="tech-pill">Custom Game</span>
+            </div>
+            <div class="project-links">
+              <!-- <a href="#" class="project-link">App Store →</a> -->
+              <a href="https://github.com/Mostafa2115/Balloon-Game" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+         <div class="project-card reveal reveal-delay-3">
+          <div
+            class="project-thumb"
+            style="background: linear-gradient(135deg, #1a3a1a, #2b6b2b)"
+          >
+            <span class="thumb-emoji">🎨</span>
+            <div class="project-tag">BACK-END</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">SHOP EASY</h3>
+            <p class="project-desc">
+A simple database server allows you to apply what you've learned and then complete the purchase process. The backend is built using C# and SQL databases, providing a robust API for product management, user authentication, and order processing.            </p>
+            <div class="project-tech">
+              <span class="tech-pill">C#</span>
+              <span class="tech-pill">SQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/MAXIMOUSHELMY/shop-easy" class="project-link">GitHub →</a>
+              <!-- <a href="#" class="project-link">Docs →</a> -->
+            </div>
+          </div>
+        </div>
+
+       <!-- <div class="project-card reveal reveal-delay-1">
+          <div
+            class="project-thumb"
+            style="background: linear-gradient(135deg, #3a1a3a, #6b2b6b)"
+          >
+            <span class="thumb-emoji">🤖</span>
+            <div class="project-tag">Full Stack</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">AI Chat Platform</h3>
+            <p class="project-desc">
+              Real-time AI assistant platform with WebSocket chat, conversation
+              history, and multi-model support.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Next.js</span>
+              <span class="tech-pill">OpenAI</span>
+              <span class="tech-pill">Socket.io</span>
+              <span class="tech-pill">PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo →</a>
+              <a href="#" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div
+            class="project-thumb"
+            style="background: linear-gradient(135deg, #1a2a3a, #1a4a6a)"
+          >
+            <span class="thumb-emoji">📊</span>
+            <div class="project-tag">Flutter</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Finance Tracker App</h3>
+            <p class="project-desc">
+              Personal finance management app with beautiful charts, budget
+              goals, and smart spending insights.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Flutter</span>
+              <span class="tech-pill">Riverpod</span>
+              <span class="tech-pill">SQLite</span>
+              <span class="tech-pill">FL Chart</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">Play Store →</a>
+              <a href="#" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-3">
+          <div
+            class="project-thumb"
+            style="background: linear-gradient(135deg, #2a1a0a, #5a3a0a)"
+          >
+            <span class="thumb-emoji">🛒</span>
+            <div class="project-tag">UI/UX</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Restaurant Booking App</h3>
+            <p class="project-desc">
+              End-to-end restaurant experience — reservation system, menu
+              builder, and QR-based digital menus.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Figma</span>
+              <span class="tech-pill">Flutter</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Firebase</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">Case Study →</a>
+              <a href="#" class="project-link">GitHub →</a>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-bar"></div>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience">
+      <div class="exp-inner">
+        <div class="reveal">
+          <div class="section-label">𓆣 Experience</div>
+          <h2 class="section-title">
+            My Journey<br />Through the <em>Digital Nile</em>
+          </h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2023 — 2027</div>
+            <div class="timeline-role">study computer science (IT Engineering)</div>
+            <div class="timeline-company">ZAgAzig university</div>
+            <p class="timeline-desc">
+              I'm currently pursuing a degree in Computer Science with a focus on IT Engineering at Zagazig University. This academic journey has provided me with a strong foundation in programming, algorithms, and software development principles, which I apply to my projects and professional work.
+            </p>
+          </div>
+
+           <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-year">2025 — 2026</div>
+            <div class="timeline-role">study frontend development</div>
+            <div class="timeline-company">DEPI , ZAGAZIG</div>
+            <p class="timeline-desc">
+              We are currently studying under DEPI initiatives, in cooperation with the Ministry of Education. Through these initiatives, we study Track React and take languages ​​such as… ( HTML , CSS , JAVASCRIPT )
+            </p>
+          </div>
+
+          <!--<div class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-year">2021 — 2022</div>
+            <div class="timeline-role">Frontend Developer</div>
+            <div class="timeline-company">StartupX, Cairo</div>
+            <p class="timeline-desc">
+              Built responsive React web applications and contributed to the
+              company's component library. Reduced page load time by 40% through
+              performance optimisation.
+            </p>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-bar"></div>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact">
+      <div class="reveal">
+        <div class="section-label">𓆑 Contact</div>
+        <h2 class="section-title">Let's Build<br />Something <em>Great</em></h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: info -->
+        <div class="reveal reveal-delay-1">
+          <p class="contact-text">
+            "As the pharaohs built pyramids to last millennia, let us craft your
+            digital vision to endure, inspire, and leave a lasting mark."
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="icon">✉</div>
+              <div class="info">
+                <span class="label">Email</span>
+                <a href="mailto:maxsimoushelmy@gmail.com?subject=مرحبا&body=أهلا،">my email</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="icon">📍</div>
+              <div class="info">
+                <span class="label">Location</span>
+                <span>zagazig, Egypt</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="icon">📞</div>
+              <div class="info">
+                <span class="label">Phone</span>
+                <a href="tel:+201272615513">+20 127 261 5513</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="icon">💼</div>
+              <div class="info">
+                <span class="label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/maximus-helmy-664148335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                  target="_blank">MAXIMUS HELMY</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="icon">⌂</div>
+              <div class="info">
+                <span class="label">GitHub</span>
+                <a href="https://github.com/MAXIMOUSHELMY" target="_blank">maximus-helmy</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="reveal reveal-delay-2">
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="john@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-send" id="sendBtn">
+              <span id="sendText">Send Message 𓂀</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+      <div class="footer-logo">𓂀 maximus helmy 𓂀</div>
+
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="footer-copy">
+        © 2025 maximus helmy · Built with Passion & Hieroglyphs
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
